@@ -1,3 +1,3 @@
-`int main () {`
-    `coasdasd;`
-`}`
+`int main () {
+    coasdasd;
+}`
