@@ -28,3 +28,13 @@ public class Stablishment {
 
 }
 ```
+
+# **Methods**
+
+  All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
+
+```javascript
+public void onStatusChanged(String provider, int status, Bundle extras) {
+
+}
+```
