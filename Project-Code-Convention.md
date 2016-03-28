@@ -23,7 +23,8 @@ The functional order of the components of the class are:
 
 Example of Code:
 
-'''java
+```javascript
 public class Stablishment {
+
 }
-'''
+```
