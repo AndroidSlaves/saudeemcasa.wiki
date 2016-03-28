@@ -55,5 +55,7 @@ public class Stablishment {
     private String latitude = "";
     private String longitude = "";
     private String type = "";
+    private String postalCode = "";
 }
 ```
+
