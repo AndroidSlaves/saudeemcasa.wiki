@@ -38,3 +38,22 @@ public void onStatusChanged(String provider, int status, Bundle extras) {
 
 }
 ```
+
+# **Attributes/Variables**
+
+The attributes must follow this formatting standard:
+
+* Only one declaration in each line.
+* The names must follow the standard lowerCamelCase.
+* They can't be abbreviated.
+* They can't have special characters.
+* For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
+
+```javascript
+public class Stablishment {
+
+    private String latitude = "";
+    private String longitude = "";
+    private String type = "";
+}
+```
