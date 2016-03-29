@@ -61,7 +61,7 @@ public class Stablishment {
 ```
 ```javascript
 public class Search extends Bean{
-	public static int COURSE = 0;
-	public static int INSTITUTION = 1;
+	public static int course_search = 0;
+	public static int institution_search = 1;
 }
 ```
