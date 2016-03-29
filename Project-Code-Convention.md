@@ -68,8 +68,6 @@ public class Search extends Bean {
 	public static int institution_search = 1;
 }
 ```
-# **5. Tamanho de linha**
+# **5. Line length**
 
-# **6. Comentários**
-
-# **7. Attributes/Variables**
+Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
