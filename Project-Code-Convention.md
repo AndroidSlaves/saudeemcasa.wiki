@@ -60,8 +60,13 @@ public class Stablishment {
 }
 ```
 ```javascript
-public class Search extends Bean{
+public class Search extends Bean {
 	public static int course_search = 0;
 	public static int institution_search = 1;
 }
 ```
+# **Tamanho de linha**
+
+# **Comentários**
+
+# **Attributes/Variables**
