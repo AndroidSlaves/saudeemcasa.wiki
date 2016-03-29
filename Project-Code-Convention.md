@@ -1,3 +1,6 @@
+[Naming Files][1]
+
+
 # **1. Naming Files**
 
   All the project file's content must be named in English. The name of the files in Java must have the same name of the Class. Java establishes an order that must be used in the file:
@@ -5,7 +8,7 @@
 * Imports
 * Class and it's methods.
 
-# **Classes**
+# **2. Classes**
 
   The name of the classes must begin with capital letter in the singular, and must not be abbreviated. The following rules must be followed:
 
@@ -29,7 +32,7 @@ public class Stablishment {
 }
 ```
 
-# **Methods**
+# **3. Methods**
 
   All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
 
@@ -39,7 +42,7 @@ public void onStatusChanged(String provider, int status, Bundle extras) {
 }
 ```
 
-# **Attributes/Variables**
+# **4. Attributes/Variables**
 
 The attributes must follow this formatting standard:
 
@@ -65,8 +68,8 @@ public class Search extends Bean {
 	public static int institution_search = 1;
 }
 ```
-# **Tamanho de linha**
+# **5. Tamanho de linha**
 
-# **Comentários**
+# **6. Comentários**
 
-# **Attributes/Variables**
+# **7. Attributes/Variables**
