@@ -81,11 +81,11 @@ The comments must be initialized first with capital letter. At their end, it mus
 To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
 
 ```javascript
-/*
+      /**
         * Starts the application being inside the if for the first usage
         * and the else for the times after that. Receives the response
         * from server, take objects out of json and add to database
-        * */
+        **/
     public void initControllerHospital() throws IOException, JSONException,
                                                 ConnectionErrorException {
 ...
@@ -93,11 +93,11 @@ To document a method or a class, you must use the type '/** & */, and to start t
 For comments of a variable, must use // for single declaration to short comments, and for a long comment write block commentary(/* */).
 
 ```javascript
-   /*
-    * Request the rating for the 15 first hospitals so that it can be shown
-    * at the HospitalList
-    */
     public void requestRating() throws ConnectionErrorException {
+       /*
+        * Request the rating for the 15 first hospitals so that it can be shown
+        * at the HospitalList
+        */
         HttpConnection httpConnection = new HttpConnection(); //new connection
 ```
 If technical comments exceed one line they must be changed from '//' to /* & */.
