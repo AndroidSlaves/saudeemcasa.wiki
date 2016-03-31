@@ -83,10 +83,11 @@ To document a method or a class, you must use the type '/** & */, and to start t
 ```javascript
 /*
         * Starts the application being inside the if for the first usage
-        * and the else for the times after that.
-        * Receives the response from server, take objects out of json and add to database
+        * and the else for the times after that. Receives the response
+        * from server, take objects out of json and add to database
         * */
-    public void initControllerHospital() throws IOException, JSONException, ConnectionErrorException {
+    public void initControllerHospital() throws IOException, JSONException,
+                                                ConnectionErrorException {
 ...
 ```
 For comments of a variable, must use // for single declaration to short comments, and for a long comment write block commentary(/* */).
