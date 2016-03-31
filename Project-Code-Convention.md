@@ -71,3 +71,41 @@ public class Search extends Bean {
 # **5. Line length**
 
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
+
+# **6. Comments**
+
+Comments must be the second type of information that is being declared.
+
+The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
+
+To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
+
+```javascript
+/*
+        * Starts the application being inside the if for the first usage
+        * and the else for the times after that.
+        * Receives the response from server, take objects out of json and add to database
+        * */
+    public void initControllerHospital() throws IOException, JSONException, ConnectionErrorException {
+...
+```
+For comments of a variable, must use // for single declaration to short comments, and for a long comment write block commentary(/* */).
+
+```javascript
+   /*
+    * Request the rating for the 15 first hospitals so that it can be shown
+    * at the HospitalList
+    */
+    public void requestRating() throws ConnectionErrorException {
+        HttpConnection httpConnection = new HttpConnection(); //new connection
+```
+If technical comments exceed one line they must be changed from '//' to /* & */.
+
+```javascript
+        /* 
+         * Return the unique instance of DrugstoreController active in the
+         * project.
+         */
+        return instance;
+    }
+```
