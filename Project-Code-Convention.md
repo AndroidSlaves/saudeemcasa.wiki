@@ -110,3 +110,9 @@ If technical comments exceed one line they must be changed from '//' to /* & */.
         return instance;
     }
 ```
+
+# **7. Keys & Indent:**
+
+7.1 General Rules
+
+All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces.
