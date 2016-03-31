@@ -113,6 +113,79 @@ If technical comments exceed one line they must be changed from '//' to /* & */.
 
 # **7. Keys & Indent:**
 
-7.1 General Rules
+**7.1 General Rules**
 
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces.
+
+```javascript
+   for() {
+       if() {
+       } else if() {
+       } else {
+       }
+   }
+```
+
+**7.2 Blank Lines**
+
+The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line. Between imports from different API's there must be a blank line.
+
+```javascript
+package mds.gpp.saudeemcasa.view;
+
+import android.os.Bundle;
+import android.support.v4.app.FragmentActivity;
+
+import com.google.android.gms.maps.CameraUpdateFactory;
+import com.google.android.gms.maps.GoogleMap;
+import com.google.android.gms.maps.SupportMapFragment;
+
+import mds.gpp.saudeemcasa.R;
+import mds.gpp.saudeemcasa.controller.DrugStoreController;
+
+public class GoogleMapDrugStore extends FragmentActivity{
+
+    private GoogleMap mMap;
+    DrugStoreController controller = DrugStoreController.getInstance(this);
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) 
+```
+
+**7.3 Blank Spaces**
+
+Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
+
+```javascript
+private static final long MIN_TIME_BW_UPDATES = 1000 * 60 * 1;
+
+locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
+                            MIN_TIME_BW_UPDATES, MIN_DISTANCE_CHANGE_FOR_UPDATES,this);
+```
+
+**7.4 Line Breakers**
+
+Instructions that break the line must be aligned with the operator '+' in the next line. In parameters, the line breaker (if necessary) must be after a comma.
+
+```javascript
+textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toString() 
+                                     + " Km");
+```
+
+**7.5 Annotations**
+
+Annotations should be write in previous line, see samples:
+
+```javascript
+    /* Correct way */
+    @Override
+    public int getCount() {
+        ...
+    }
+
+    /* Wrong way */
+    @Override public int getCount() {
+        ...
+    }
+```
+It should be used in any kind of annotation and any place.
