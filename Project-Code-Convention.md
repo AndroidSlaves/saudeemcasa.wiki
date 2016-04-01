@@ -143,7 +143,7 @@ import com.google.android.gms.maps.SupportMapFragment;
 import mds.gpp.saudeemcasa.R;
 import mds.gpp.saudeemcasa.controller.DrugStoreController;
 
-public class GoogleMapDrugStore extends FragmentActivity{
+public class GoogleMapDrugStore extends FragmentActivity {
 
     private GoogleMap mMap;
     DrugStoreController controller = DrugStoreController.getInstance(this);
@@ -160,7 +160,7 @@ Each attribution, with the operator '=' must be followed with an unitary space b
 private static final long MIN_TIME_BW_UPDATES = 1000 * 60 * 1;
 
 locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
-                            MIN_TIME_BW_UPDATES, MIN_DISTANCE_CHANGE_FOR_UPDATES,this);
+                            MIN_TIME_BW_UPDATES, MIN_DISTANCE_CHANGE_FOR_UPDATES, this);
 ```
 
 **7.4 Line Breakers**
