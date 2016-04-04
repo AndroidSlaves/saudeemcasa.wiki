@@ -64,6 +64,7 @@ public class Stablishment {
 ```
 ```javascript
 public class Search extends Bean {
+
 	public static int course_search = 0;
 	public static int institution_search = 1;
 }
@@ -84,23 +85,23 @@ To document a method or a class, you must use the type '/** & */, and to start t
       /**
         * Starts the application being inside the if for the first usage
         * and the else for the times after that. Receives the response
-        * from server, take objects out of json and add to database
+        * from server, take objects out of json and add to database.
         **/
     public void initControllerHospital() throws IOException, JSONException,
                                                 ConnectionErrorException {
+    }
+
 ...
 ```
-For comments of a variable, must use // for single declaration to short comments, and for a long comment write block commentary(/* */).
+For comments inside methods, must use // for single declaration to short comments.
 
 ```javascript
     public void requestRating() throws ConnectionErrorException {
-       /*
-        * Request the rating for the 15 first hospitals so that it can be shown
-        * at the HospitalList
-        */
-        HttpConnection httpConnection = new HttpConnection(); //new connection
+       
+        HttpConnection httpConnection = new HttpConnection(); // New Connection.
+    }
 ```
-If technical comments exceed one line they must be changed from '//' to /* & */.
+If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
 ```javascript
         /* 
@@ -174,7 +175,7 @@ textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toS
 
 **7.5 Annotations**
 
-Annotations should be write in previous line, see samples:
+Annotations should be written in previous line, see samples:
 
 ```javascript
     /* Correct way */
@@ -189,3 +190,30 @@ Annotations should be write in previous line, see samples:
     }
 ```
 It should be used in any kind of annotation and any place.
+
+# **8. Test**
+The name of the test classes must have "Test" followed by the name of the tested class. 
+```javascript
+   TestHospitalDao.java
+```
+The name of the methods must sugest the funcionality witch is being tested.
+
+```javascript
+   public void testHospitalListFromJSON(){
+
+        HospitalDao hospitalDao = HospitalDao.getInstance(myActivity.getApplicationContext());
+
+        try {
+            jsonHelper.hospitalListFromJSON(loadJSONFromAsset("json_test_data.json"));
+        } catch (JSONException e) {
+            assertTrue(false);
+        }
+        if(hospitalDao.getAllHospitals().size()>0){
+            assertTrue(true);
+        }else{
+            assertTrue(false);
+        }
+        hospitalDao.deleteAllHospitals();
+
+    }
+```
