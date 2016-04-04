@@ -199,21 +199,10 @@ The name of the test classes must have "Test" followed by the name of the tested
 The name of the methods must sugest the funcionality witch is being tested.
 
 ```javascript
-   public void testHospitalListFromJSON(){
-
-        HospitalDao hospitalDao = HospitalDao.getInstance(myActivity.getApplicationContext());
-
-        try {
-            jsonHelper.hospitalListFromJSON(loadJSONFromAsset("json_test_data.json"));
-        } catch (JSONException e) {
-            assertTrue(false);
-        }
-        if(hospitalDao.getAllHospitals().size()>0){
-            assertTrue(true);
-        }else{
-            assertTrue(false);
-        }
-        hospitalDao.deleteAllHospitals();
-
+ @Test
+    public void testGetPostalCode() {
+        DrugStore drugStore = new DrugStore();
+        drugStore.setPostalCode("2034");
+        assertEquals("2034", drugStore.getPostalCode());
     }
 ```
