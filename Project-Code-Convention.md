@@ -110,13 +110,15 @@ public class Stablishment {
 
 # **3. Methods**
 
-  All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
+  All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter. 
+
+Methods must be named in lowerCammelCase and needs a verb to describe the action he execute. 
 
 Example:
 
 ```java
 public void onStatusChanged(String provider, int status, Bundle extras) {
-
+    ...
 }
 ```
 
@@ -134,19 +136,29 @@ The attributes must follow this formatting standard:
 Example of variables:
 ```java
 public class Stablishment {
-
-    private String latitude = "";
-    private String longitude = "";
-    private String type = "";
+    
+    // Right Way
     private String postalCode = "";
+
+    // Wrong Way
+    private String postalcode = "";
+    // Wrong Way
+    private String PostalCode = "";
+    // Wrong Way
+    private String POSTALcode = "";
 }
 ```
 
-Global variables example:
+Global variables examples:
 ```java
 public class HospitalAdapter extends ArrayAdapter<Hospital> {
     ...
-    public static final int COUNT = 15;
+    // Right way.
+    public static final int HOSPITAL_QUANTITY = 15;
+    // Wrong way
+    public static final int hospital_Quantity = 15;
+    // Wrong way
+    public static final int hOsPiTal_QuAnTiTy = 15;
     ...
 }
 ```
@@ -176,15 +188,24 @@ public class Hospital extends Stablishment {
 ```
 
 ### **6.2 Single Line/Multiple Lines Comments**
-For comments inside methods, must use `//` for single declaration to short comments.
+For single line comments, we use `//`. The `//` can be used inside methods, inside classes, and for short declaration comment.
 
 Example of single line comment:
 ```java
     public void requestRating() throws ConnectionErrorException {
-       
+        // Right Way to Comment
         HttpConnection httpConnection = new HttpConnection(); // New Connection.
     }
 ```
+```java
+    public void requestRating() throws ConnectionErrorException {
+        /* WRONG WAY TO COMMENT */ 
+        HttpConnection httpConnection = new HttpConnection(); /* New Connection */.
+    }
+```
+
+__The `/*...*/` is used only in `if-else` statements to show which one don't have an action.
+
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
 Example of multiple lines comment:
@@ -239,10 +260,23 @@ Example:
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments). 
 
 ```java
+   // Right Way.
    for() {
        if() {
        } else if() {
        } else {
+       }
+   }
+```
+
+```java
+   // Wrong Way.
+   for() {
+       if() {
+       } 
+       else if() {
+       } 
+       else {
        }
    }
 ```
