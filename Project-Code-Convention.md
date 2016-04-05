@@ -378,7 +378,16 @@ The name of the methods must sugest the funcionality witch is being tested.
 
 # **9. Exceptions**
 
-Under Construction.
+When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
+
+When you finish the 'try', must start in the same line with the 'catch' with a space of the end of one and the beginning of the other.
+
+```java
+                try {
+                    hospitalController.initControllerHospital();
+                } catch (ConnectionErrorException failedConnection) {
+                    showMessageOnThread(messageFailedConnection, messageHandler);
+                }
 
 # **10. A Very Brief Example**
 
