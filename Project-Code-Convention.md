@@ -63,6 +63,31 @@ Example of Code:
 
 ```java
 public class Stablishment {
+    private String latitude = "";
+    private String longitude = "";
+    private String type = "";
+    private String telephone = "";
+    private String name = "";
+    private String city = "";
+    private String address = "";
+    private String state = "";
+    private float rate = 0;
+    private String id;
+    private float distance = 0;
+
+    public Stablishment(String name, String telephone) {
+        this.name = name;
+        this.telephone = telephone;
+    }
+
+    public String getId() {
+        return id;
+    }
+    public void setId(String id) {
+        this.id = id;
+    }
+
+...
 
 }
 ```
