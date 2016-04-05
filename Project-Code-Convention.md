@@ -138,7 +138,7 @@ Example of variables:
 ```java
 public class Stablishment {
     
-    // Right Way
+    // Correct way.
     private String postalCode = "";
 
     // Wrong Way
@@ -154,7 +154,7 @@ Global variables examples:
 ```java
 public class HospitalAdapter extends ArrayAdapter<Hospital> {
     ...
-    // Right way.
+    // Correct way.
     public static final int HOSPITAL_QUANTITY = 15;
     // Wrong way
     public static final int hospital_Quantity = 15;
@@ -194,7 +194,7 @@ For single line comments, we use `//`. The `//` can be used inside methods, insi
 Example of single line comment:
 ```java
     public void requestRating() throws ConnectionErrorException {
-        // Right Way to Comment
+        // Correct way.
         HttpConnection httpConnection = new HttpConnection(); // New Connection.
     }
 ```
@@ -261,7 +261,7 @@ Example:
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments). 
 
 ```java
-   // Right Way.
+   // Correct way.
    for() {
        if() {
        } else if() {
@@ -333,13 +333,13 @@ textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toS
 Annotations should be written in previous line, see samples:
 
 ```java
-    /* Correct way */
+    // Correct way.
     @Override
     public int getCount() {
         ...
     }
 
-    /* Wrong way */
+    // Wrong way.
     @Override public int getCount() {
         ...
     }
