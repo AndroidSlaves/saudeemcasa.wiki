@@ -36,13 +36,13 @@ import mds.gpp.saudeemcasa.model.Hospital;
 public class HospitalAdapter extends ArrayAdapter<Hospital>   {
 
     private Context context = null;
-    private ArrayList<Hospital> lista = null;
+    private ArrayList<Hospital> list = null;
     public static final int COUNT = 15;
 
-    public HospitalAdapter(Context context, ArrayList<Hospital> lista){
-        super(context, 0, lista);
+    public HospitalAdapter(Context context, ArrayList<Hospital> list){
+        super(context, 0, list);
         this.context = context;
-        this.lista = lista;
+        this.list = list;
     }
 
 ...
@@ -66,7 +66,7 @@ The functional order of the components of the class are:
 * Main methods
 * Helper methods
 
-Example of Code:
+Example:
 
 ```java
 public class Stablishment {
@@ -103,6 +103,8 @@ public class Stablishment {
 
   All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
 
+Example:
+
 ```java
 public void onStatusChanged(String provider, int status, Bundle extras) {
 
@@ -120,6 +122,7 @@ The attributes must follow this formatting standard:
 * For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
 * Global variables should not be used, but if it must then it shall follow the java pattern: name_name
 
+Example of variables:
 ```java
 public class Stablishment {
 
@@ -129,13 +132,17 @@ public class Stablishment {
     private String postalCode = "";
 }
 ```
-```java
-public class Search extends Bean {
 
-	public static int course_search = 0;
-	public static int institution_search = 1;
+Global variables example:
+```java
+public class HospitalAdapter extends ArrayAdapter<Hospital> {
+    ...
+    public static final int COUNT = 15;
+    ...
 }
 ```
+
+
 # **5. Line length**
 
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
@@ -148,20 +155,22 @@ The comments must be initialized first with capital letter. At their end, it mus
 
 To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
 
+Example of Class comment:
 ```java
       /**
         * Starts the application being inside the if for the first usage
         * and the else for the times after that. Receives the response
         * from server, take objects out of json and add to database.
-        **/
+        */
     public void initControllerHospital() throws IOException, JSONException,
                                                 ConnectionErrorException {
     }
 
 ...
 ```
-For comments inside methods, must use // for single declaration to short comments.
+For comments inside methods, must use `//` for single declaration to short comments.
 
+Example of single line comment:
 ```java
     public void requestRating() throws ConnectionErrorException {
        
@@ -170,6 +179,7 @@ For comments inside methods, must use // for single declaration to short comment
 ```
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
+Example of multiple lines comment:
 ```java
         /* 
          * Return the unique instance of DrugstoreController active in the
@@ -179,11 +189,30 @@ If technical comments exceed one line they must be changed from '//' to /* & */,
     }
 ```
 
+When `if`/`else` statement have no action, leave a commentary like this.
+
+Example 1:
+```java
+if(DrugStoreDao.instance != null) {
+    /* !Nothing To Do. */
+} else {
+    DrugStoreDao.instance = new DrugStoreDao( context );
+}
+```
+Example 2:
+```java
+if (drugstoreController.getAllDrugstores().size()>0 && 
+                        hospitalController.getAllHospitals().size()>0) {
+    toListScreen();
+} else {
+    /* ! Nothing To Do. */
+}
+```
 # **7. Keys & Indent:**
 
 **7.1 General Rules**
 
-All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces.
+All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in . 
 
 ```java
    for() {
