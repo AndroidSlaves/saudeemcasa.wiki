@@ -37,6 +37,8 @@ public class HospitalAdapter extends ArrayAdapter<Hospital>   {
         this.context = context;
         this.lista = lista;
     }
+. . .
+}
 ```
 
 # **2. Classes**
