@@ -165,16 +165,14 @@ To document a method or a class, you must use the type '/** & */, and to start t
 
 Example of Class comment:
 ```java
-      /**
-        * Starts the application being inside the if for the first usage
-        * and the else for the times after that. Receives the response
-        * from server, take objects out of json and add to database.
-        */
-    public void initControllerHospital() throws IOException, JSONException,
-                                                ConnectionErrorException {
-    }
-
-...
+/**
+ * Hospital class inherits Stablisment. Hospital has two attributes more
+ * than stablishment. Are they, number and district. Both used to add more
+ * information on hospital address.
+ */
+public class Hospital extends Stablishment {
+    ...
+}
 ```
 
 ### **6.2 Single Line/Multiple Lines Comments**
