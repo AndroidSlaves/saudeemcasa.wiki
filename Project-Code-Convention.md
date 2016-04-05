@@ -406,7 +406,7 @@ import java.util.ArrayList;
 import mds.gpp.saudeemcasa.R;
 
 /**
- * This is an class comment.
+ * This is a class comment.
  * Describes something about class.
  */
 public class ResumedCodeConvention {
