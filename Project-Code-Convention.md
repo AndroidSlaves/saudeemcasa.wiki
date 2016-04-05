@@ -112,7 +112,8 @@ public class Stablishment {
 
   All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter. 
 
-Methods must be named in lowerCammelCase and needs a verb to describe the action he execute. 
+* Methods must be named in lowerCammelCase.
+* Methods needs a verb to describe the action he execute. 
 
 Example:
 
@@ -204,7 +205,7 @@ Example of single line comment:
     }
 ```
 
-__The `/*...*/` is used only in `if-else` statements to show which one don't have an action.
+_The `/*...*/` single line comment is used only in `if-else` statements to show which one don't have an action._
 
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
