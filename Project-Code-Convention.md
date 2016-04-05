@@ -132,7 +132,7 @@ The attributes must follow this formatting standard:
 * They can't be abbreviated.
 * They can't have special characters.
 * For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
-* Global variables should not be used, but if it must then it shall follow the java pattern: name_name
+* Global variables should not be used, but if it must then it shall follow the java pattern: NAME_NAME
 
 Example of variables:
 ```java
