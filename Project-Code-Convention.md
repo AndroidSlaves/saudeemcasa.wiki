@@ -148,7 +148,7 @@ public class HospitalAdapter extends ArrayAdapter<Hospital> {
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
 # **6. Comments**
-
+## **6.1 Class Comments**
 Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
@@ -168,6 +168,8 @@ Example of Class comment:
 
 ...
 ```
+
+## **6.2 Methods Comments**
 For comments inside methods, must use `//` for single declaration to short comments.
 
 Example of single line comment:
@@ -189,7 +191,8 @@ Example of multiple lines comment:
     }
 ```
 
-When `if`/`else` statement have no action, leave a commentary like this.
+## **6.3 Statement Comments**
+When `if` / `else` statement have no action, leave a commentary like this.
 
 Example 1:
 ```java
