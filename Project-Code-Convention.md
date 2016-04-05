@@ -388,6 +388,13 @@ When you finish the 'try', must start in the same line with the 'catch' with a s
                 } catch (ConnectionErrorException failedConnection) {
                     showMessageOnThread(messageFailedConnection, messageHandler);
                 }
+```
+
+When using "Throws" to pass the exception on to the next function in order to treat it, the method should look like this: 
+
+```java
+    public void initControllerHospital() throws ConnectionErrorException {
+```
 
 # **10. A Very Brief Example**
 
