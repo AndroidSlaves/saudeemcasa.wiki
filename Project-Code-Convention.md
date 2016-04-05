@@ -148,7 +148,7 @@ public class HospitalAdapter extends ArrayAdapter<Hospital> {
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
 # **6. Comments**
-## **6.1 Class Comments**
+### **6.1 Class Comments**
 Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
@@ -169,7 +169,7 @@ Example of Class comment:
 ...
 ```
 
-## **6.2 Single Line/Multiple Lines Comments**
+### **6.2 Single Line/Multiple Lines Comments**
 For comments inside methods, must use `//` for single declaration to short comments.
 
 Example of single line comment:
@@ -191,7 +191,7 @@ Example of multiple lines comment:
     }
 ```
 
-## **6.3 Statement Comments**
+### **6.3 Statement Comments**
 When `if` / `else` statement have no action, leave a commentary like this.
 
 Example 1:
@@ -212,7 +212,10 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
 }
 ```
 
-## **6.4 File Initial Comment**
+### **6.4 File Initial Comment**
+All source files should begin with a c-style comment that lists the programmer(s), the date, the file name and your extension, and also a brief description of the purpose of the program.
+
+Example:
 ```java
 /*
  * Class name: Hospital.java
@@ -225,7 +228,7 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
 
 # **7. Keys & Indent:**
 
-**7.1 General Rules**
+### **7.1 General Rules**
 
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments). 
 
@@ -238,7 +241,7 @@ All keys must be in the same line of command. The value of a tab must be equival
    }
 ```
 
-**7.2 Blank Lines**
+### **7.2 Blank Lines**
 
 The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line. Between imports from different API's there must be a blank line.
 
@@ -264,7 +267,7 @@ public class GoogleMapDrugStore extends FragmentActivity {
     protected void onCreate(Bundle savedInstanceState) 
 ```
 
-**7.3 Blank Spaces**
+### **7.3 Blank Spaces**
 
 Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
 
@@ -275,7 +278,7 @@ locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
                             MIN_TIME_BW_UPDATES, MIN_DISTANCE_CHANGE_FOR_UPDATES, this);
 ```
 
-**7.4 Line Breakers**
+### **7.4 Line Breakers**
 
 Instructions that break the line must be aligned with the operator '+' in the next line. In parameters, the line breaker (if necessary) must be after a comma.
 
@@ -284,7 +287,7 @@ textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toS
                                      + " Km");
 ```
 
-**7.5 Annotations**
+### **7.5 Annotations**
 
 Annotations should be written in previous line, see samples:
 
