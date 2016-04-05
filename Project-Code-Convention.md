@@ -36,7 +36,7 @@ public class Stablishment {
 
   All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
 
-```javascript
+```java
 public void onStatusChanged(String provider, int status, Bundle extras) {
 
 }
@@ -53,7 +53,7 @@ The attributes must follow this formatting standard:
 * For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
 * Global variables should not be used, but if it must then it shall follow the java pattern: name_name
 
-```javascript
+```java
 public class Stablishment {
 
     private String latitude = "";
@@ -62,7 +62,7 @@ public class Stablishment {
     private String postalCode = "";
 }
 ```
-```javascript
+```java
 public class Search extends Bean {
 
 	public static int course_search = 0;
@@ -81,7 +81,7 @@ The comments must be initialized first with capital letter. At their end, it mus
 
 To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
 
-```javascript
+```java
       /**
         * Starts the application being inside the if for the first usage
         * and the else for the times after that. Receives the response
@@ -95,7 +95,7 @@ To document a method or a class, you must use the type '/** & */, and to start t
 ```
 For comments inside methods, must use // for single declaration to short comments.
 
-```javascript
+```java
     public void requestRating() throws ConnectionErrorException {
        
         HttpConnection httpConnection = new HttpConnection(); // New Connection.
@@ -103,7 +103,7 @@ For comments inside methods, must use // for single declaration to short comment
 ```
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
-```javascript
+```java
         /* 
          * Return the unique instance of DrugstoreController active in the
          * project.
@@ -118,7 +118,7 @@ If technical comments exceed one line they must be changed from '//' to /* & */,
 
 All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces.
 
-```javascript
+```java
    for() {
        if() {
        } else if() {
@@ -131,7 +131,7 @@ All keys must be in the same line of command. The value of a tab must be equival
 
 The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line. Between imports from different API's there must be a blank line.
 
-```javascript
+```java
 package mds.gpp.saudeemcasa.view;
 
 import android.os.Bundle;
@@ -157,7 +157,7 @@ public class GoogleMapDrugStore extends FragmentActivity {
 
 Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
 
-```javascript
+```java
 private static final long MIN_TIME_BW_UPDATES = 1000 * 60 * 1;
 
 locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
@@ -168,7 +168,7 @@ locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
 
 Instructions that break the line must be aligned with the operator '+' in the next line. In parameters, the line breaker (if necessary) must be after a comma.
 
-```javascript
+```java
 textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toString() 
                                      + " Km");
 ```
@@ -177,7 +177,7 @@ textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toS
 
 Annotations should be written in previous line, see samples:
 
-```javascript
+```java
     /* Correct way */
     @Override
     public int getCount() {
@@ -193,12 +193,12 @@ It should be used in any kind of annotation and any place.
 
 # **8. Test**
 The name of the test classes must have "Test" followed by the name of the tested class. 
-```javascript
+```java
    TestHospitalDao.java
 ```
 The name of the methods must sugest the funcionality witch is being tested.
 
-```javascript
+```java
  @Test
     public void testGetPostalCode() {
         DrugStore drugStore = new DrugStore();
