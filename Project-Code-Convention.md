@@ -169,7 +169,7 @@ Example of Class comment:
 ...
 ```
 
-## **6.2 Methods Comments**
+## **6.2 Single Line/Multiple Lines Comments**
 For comments inside methods, must use `//` for single declaration to short comments.
 
 Example of single line comment:
@@ -211,11 +211,23 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
     /* ! Nothing To Do. */
 }
 ```
+
+## **6.4 File Initial Comment**
+```java
+/*
+ * Class name: Hospital.java
+ * Date: April 4, 2016.
+ * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, Vinícius Carvalho.
+ * Purpose: Represents hospital entity.
+ */
+```
+
+
 # **7. Keys & Indent:**
 
 **7.1 General Rules**
 
-All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in . 
+All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments). 
 
 ```java
    for() {
