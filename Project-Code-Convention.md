@@ -157,11 +157,10 @@ public class HospitalAdapter extends ArrayAdapter<Hospital> {
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
 # **6. Comments**
-### **6.1 Class Comments**
 Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
-
+### **6.1 Class Comments**
 To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
 
 Example of Class comment:
