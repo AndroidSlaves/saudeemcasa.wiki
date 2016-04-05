@@ -17,7 +17,8 @@
     * [7.4. Line Breakers](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#74-line-breakers)
     * [7.5. Annotations](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#75-annotations)
 8. [Test](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#8-test)
-9. [Exceptions]()
+9. [Exceptions](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#9-exceptions)
+10. [A Very Brief Example](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#10-a-very-brief-example)
 
 # **1. Naming Files**
 
@@ -380,3 +381,74 @@ The name of the methods must sugest the funcionality witch is being tested.
 Under Construction.
 
 # **10. A Very Brief Example**
+
+```java
+/*
+ * Class name: ResumedCodeConvention.java
+ * Date: April 4, 2016.
+ * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, 
+                Vinícius Carvalho.
+ * Purpose: Resume all Code Conventions.
+ */
+
+// Package of file.
+package mds.gpp.saudeemcasa.sample;
+
+// Android API imports.
+import android.content.*;
+import android.view.*;
+import android.widget.*;
+
+// Java API import.
+import java.util.ArrayList;
+
+// Project imports.
+import mds.gpp.saudeemcasa.R;
+
+/**
+ * This is an class comment.
+ * Describes something about class.
+ */
+public class ResumedCodeConvention {
+    // ### First, the attributes of class. ###    
+    
+    // Hello! This is a single line comment!
+    // Always initialize variables, lowerCammelCase, and pay attention on blank spaces.
+    private String phraseExample = "";
+    
+    // This is an global variable. Name like this -> VARIABLE_NAME.
+    public static final int MAX_VALUE = 10;
+
+
+    // ### Constructor of class. ###
+    public ResumedCodeConvention() {
+        ...
+    }
+
+    
+    // ### Methods of class. ###
+    
+    /*
+     * Methods must be named in lowerCammelCase,
+     * And needs a verb to describe the action he execute.
+     *
+     * Oh! By the way, this represents an MULTIPLE LINE COMMENT. 
+     */
+     public void getPhraseExample() {
+         return phraseExample;
+     }
+
+     ...
+
+     if(somethingHappened()) {
+         // Example of unique usage of /* ... */ single line comment.
+         /* ! Nothing To Do. */
+     } else if() {
+         ...
+     } else {
+         ...
+     }
+     
+     
+}
+```
