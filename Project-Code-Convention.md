@@ -20,6 +20,7 @@
 # **1. Naming Files**
 
   All the project file's content must be named in English. The name of the files in Java must have the same name of the Class. Java establishes an order that must be used in the file:
+* [File Initial Comment](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
 * Package
 * Imports
 * Class and it's methods.
@@ -27,6 +28,15 @@
 Example:
 
 ```java
+/*
+ * Class name: HospitalAdapter.java
+ * Date: April 4, 2016.
+ * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, 
+                Vinícius Carvalho.
+ * Purpose: Class that create an item list for the user by inflating the items and putting them on the
+ *          screen.
+ */
+
 package mds.gpp.saudeemcasa.adapter;
 
 import android.content.Context;
@@ -248,7 +258,8 @@ Example:
 /*
  * Class name: Hospital.java
  * Date: April 4, 2016.
- * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, Vinícius Carvalho.
+ * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, 
+                Vinícius Carvalho.
  * Purpose: Represents hospital entity.
  */
 ```
