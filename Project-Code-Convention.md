@@ -16,6 +16,8 @@
     * [7.3. Blank Spaces](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#73-blank-spaces)
     * [7.4. Line Breakers](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#74-line-breakers)
     * [7.5. Annotations](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#75-annotations)
+8. [Test](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#8-test)
+9. [Exceptions]()
 
 # **1. Naming Files**
 
@@ -372,3 +374,9 @@ The name of the methods must sugest the funcionality witch is being tested.
         assertEquals("2034", drugStore.getPostalCode());
     }
 ```
+
+# **9. Exceptions**
+
+Under Construction.
+
+# **10. A Very Brief Example**
