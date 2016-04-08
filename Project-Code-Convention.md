@@ -247,8 +247,8 @@ If technical comments exceed one line they must be changed from '//' to /* & */,
 Example of multiple lines comment:
 ```java
         /* 
-         * Return the unique instance of DrugstoreController active in the
-         * project.
+         * Return the unique instance of DrugstoreController active in the project, in order to
+         * not have multiple at the same time.
          */
         return instance;
     }
