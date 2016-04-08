@@ -254,17 +254,15 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
 ```
 
 ### **6.4 File Initial Comment**
-All source files should begin with a c-style comment that lists the programmer(s), the date, the file name and your extension, and also a brief description of the purpose of the program.
+All source files should begin with a c-style comment that contains the file name, file extension, and a brief description of the purpose of the program with two sentences max. The comment syntax should beggin with thirty * and end with * following the exemple:
 
-Example:
 ```java
-/*
- * Class name: Hospital.java
- * Date: April 4, 2016.
- * Programmers: Iolane Andrade, Lucas Brilhante, Pedro Ivo de Andrade, 
-                Vinícius Carvalho.
- * Purpose: Represents hospital entity.
- */
+/*****************************
+ * Class name: Hospital (.java)
+ *
+ * Purpose: Represents a generic hospital entity. Stores the data
+ * that characterize the hospital organization.
+ ****************************/
 ```
 
 
