@@ -186,17 +186,16 @@ Avoid lines longer than 80 characters. When a statement won't fill in a single l
 Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
-### **6.1 Class Comments**
-To document a method or a class, you must use the type '/** & */, and to start typing there must be a space. 
+### **6.1 Method Comments**
+To document a public method, you must use the type '/** & */, and to start typing there must be a space. 
 
 Example of Class comment:
 ```java
 /**
- * Hospital class inherits Stablisment. Hospital has two attributes more
- * than stablishment. Are they, number and district. Both used to add more
- * information on hospital address.
+  * set distance based on the coordenates for each drugstore and then
+  * sort the list
  */
-public class Hospital extends Stablishment {
+public static boolean setDistance(Context context,ArrayList<DrugStore> list) {
     ...
 }
 ```
