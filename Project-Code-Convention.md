@@ -236,12 +236,7 @@ Example of single line comment:
 ```
 
 _The `/*...*/` single line comment is used only in `if-else` statements to show which one don't have an action._
-```java
-    if(jsonParser.drugstorePublicListFromJSON(jsonPublic) &&
-                      jsonParser.drugstorePrivateListFromJSON(jsonPrivate)){
-        drugStoreList = drugStoreDao.getAllDrugStores();
-    }else{/*do nothing*/}
-```
+
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
 Example of multiple lines comment:
