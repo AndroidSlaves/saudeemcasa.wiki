@@ -6,7 +6,7 @@
 4. [Attributes/Variables](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#4-attributesvariables)
 5. [Line Length](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#5-line-length)
 6. [Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#6-comments)
-    * [6.1. Class Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#61-class-comments)
+    * [6.1. Method Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#61-method-comments)
     * [6.2. Single Line/Multiple Lines Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#62-single-linemultiple-lines-comments)
     * [6.3. Statement Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments)
     * [6.4. File Initial Comment](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
