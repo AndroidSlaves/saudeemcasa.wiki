@@ -183,21 +183,39 @@ public class HospitalAdapter extends ArrayAdapter<Hospital> {
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
 # **6. Comments**
-Comments must be the second type of information that is being declared.
+Comments should be used only when talking about context. The code should be self explanatory. Except in the beginning of classes and public methods, in which must be used java doc docummentation comments.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
 ### **6.1 Method Comments**
-To document a public method, you must use the type '/** & */, and to start typing there must be a space. 
+To document a public method, you must use the type '/** & */, and to start typing there must be a space. The comments also should include the tags @param for the parameters, @returns for the return value and @throws to explain the exception that the method throws. 
 
 Example of Class comment:
 ```java
-/**
-  * set distance based on the coordenates for each drugstore and then
-  * sort the list
- */
-public static boolean setDistance(Context context,ArrayList<DrugStore> list) {
-    ...
-}
+   /**
+     * Save or update rate from user on server database.
+     *
+     * @param rate
+     *           float value received from user input.
+     * @param androidId
+     *           string value that represents the unique android identification number.
+     * @param drugstoreId
+     *           int value that represents the stablishment unique identification number.
+     *
+     * @return response from http connection. (String)
+     *
+     * @throws ConnectionErrorException
+     *           Means that there were a problem getting the ratting from the server. 
+     */
+    public String updateRate(int rate,String androidId,String drugstoreId ) throws 
+                         ConnectionErrorException {
+        HttpConnection connection = new HttpConnection();
+        String response = null;
+
+        response = connection.newRequest("http://159.203.95.153:3000"+"/"+"rate"+"/"+
+                          "gid"+"/"+ drugstoreId+"/"+"aid"+"/"+androidId+"/"+"rating"+"/"+rate);
+
+        return response;
+    }
 ```
 
 ### **6.2 Single Line/Multiple Lines Comments**
@@ -218,7 +236,12 @@ Example of single line comment:
 ```
 
 _The `/*...*/` single line comment is used only in `if-else` statements to show which one don't have an action._
-
+```java
+    if(jsonParser.drugstorePublicListFromJSON(jsonPublic) &&
+                      jsonParser.drugstorePrivateListFromJSON(jsonPrivate)){
+        drugStoreList = drugStoreDao.getAllDrugStores();
+    }else{/*do nothing*/}
+```
 If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
 
 Example of multiple lines comment:
