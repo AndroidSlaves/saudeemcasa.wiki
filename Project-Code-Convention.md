@@ -308,9 +308,7 @@ All keys must be in the same line of command. The value of a tab must be equival
     } else {
          return false;
     }
-```
 
-```java
    // Wrong Way.
   if ( gps.canGetLocation() == true) {
         double userLongitude = gps.getLongitude();
@@ -363,11 +361,21 @@ public class GoogleMapDrugStore extends FragmentActivity {
 Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
 
 ```java
+// Correct Way.
 private static final long MIN_TIME_BW_UPDATES = 1000 * 60 * 1;
 
 public Location getLocation() {
     locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
                             MIN_TIME_BW_UPDATES, MIN_DISTANCE_CHANGE_FOR_UPDATES, this);
+    ...
+}
+
+// Wrong Way.
+private static final long MIN_TIME_BW_UPDATES=1000*60*1;
+
+public Location getLocation(){
+    locationManager.requestLocationUpdates(LocationManager.NETWORK_PROVIDER,
+                            MIN_TIME_BW_UPDATES,MIN_DISTANCE_CHANGE_FOR_UPDATES,this);
     ...
 }
 ```
@@ -377,8 +385,13 @@ public Location getLocation() {
 Instructions that break the line must be aligned with the operator '+' in the next line. In parameters, the line breaker (if necessary) must be after a comma.
 
 ```java
-textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toString() 
-                                     + " Km");
+    // Correct Way.
+    String jsonPrivate = httpConnectionPrivate.RequestAllDrugstoresByUF("http://159." +
+        "203.95.153:3000/farmacia_popular_conveniada");
+
+    // Wrong Way.
+    textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toString() + " Km");
+
 ```
 
 ### **7.5 Annotations**
