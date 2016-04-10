@@ -291,24 +291,45 @@ All keys must be in the same line of command. The value of a tab must be equival
 
 ```java
    // Correct way.
-   for() {
-       if() {
-       } else if() {
-       } else {
-       }
-   }
+    if(gps.canGetLocation()) {
+        double userLongitude = gps.getLongitude();
+        double userLatitude = gps.getLatitude();
+
+        for(int i = 0; i < list.size(); i++) {
+            float resultsadapter[] = new float[1];
+
+            Location.distanceBetween(Double.parseDouble(list.get(i).getLatitude()),
+                        Double.parseDouble(list.get(i).getLongitude()),
+                        userLatitude, userLongitude, resultsadapter);
+            list.get(i).setDistance(resultsadapter[0]);
+         }
+         sort(list, new DistanceComparator());
+         return true;
+    } else {
+         return false;
+    }
 ```
 
 ```java
    // Wrong Way.
-   for() {
-       if() {
-       } 
-       else if() {
-       } 
-       else {
-       }
-   }
+  if ( gps.canGetLocation() == true) {
+        double userLongitude = gps.getLongitude();
+        double userLatitude = gps.getLatitude();
+
+        for ( int i = 0; i < list.size(); i++ ) {
+            float resultsadapter[] = new float[1];
+
+            Location.distanceBetween(Double.parseDouble(list.get(i).getLatitude()),
+                        Double.parseDouble(list.get(i).getLongitude()),
+                        userLatitude, userLongitude, resultsadapter);
+            list.get(i).setDistance(resultsadapter[0]);
+         }
+         sort(list, new DistanceComparator());
+         return true;
+  }
+  else if ( gps.canGetLocation() == false) {
+         return false;
+  }
 ```
 
 ### **7.2 Blank Lines**
