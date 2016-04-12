@@ -156,8 +156,10 @@ public class Stablishment {
 
     // Wrong Way
     private String postalcode = "";
+
     // Wrong Way
     private String PostalCode = "";
+
     // Wrong Way
     private String POSTALcode = "";
 }
