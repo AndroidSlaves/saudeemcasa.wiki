@@ -18,8 +18,8 @@
     * [7.5. Annotations](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#75-annotations)
 8. [Test](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#8-test)
 9. [Exceptions](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#9-exceptions)
-10. [Asserts]()
-11. [A Very Brief Example]()
+10. [Asserts](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#10-asserts)
+11. [A Very Brief Example](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#11-a-very-brief-example)
 
 # **1. Naming Files**
 
