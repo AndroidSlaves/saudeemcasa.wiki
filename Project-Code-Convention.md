@@ -74,6 +74,7 @@ public class HospitalAdapter extends ArrayAdapter<Hospital>   {
 
   The name of the classes must begin with capital letter in the singular, and must not be abbreviated. The following rules must be followed:
 
+* Public classes must appear first in the class. Private should be last.
 * Names made by multiple letters must follow the standard UpperCamelCase, where each word will begin with a **capital letter**. 
 * The name must not have any characters other than the letter of the alphabet. 
 
