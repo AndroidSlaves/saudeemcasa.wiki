@@ -32,12 +32,12 @@
 Example:
 
 ```java
-/*
+/*****************************
  * Class name: HospitalAdapter (.java)
  * 
  * Purpose: Class that create an item list for the user by inflating the items and putting them on the
  *          screen.
- */
+ *****************************/
 
 package mds.gpp.saudeemcasa.adapter;
 
