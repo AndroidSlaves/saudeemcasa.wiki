@@ -436,7 +436,25 @@ When using "Throws" to pass the exception on to the next function in order to tr
     public void initControllerHospital() throws ConnectionErrorException {
 ```
 
-# **10. A Very Brief Example**
+# **10. Asserts**
+
+When creating assert one must verify parameters to avoid GIGO (garbage in, garbage out). Follow the patterns of the example:
+
+```java
+    // Wrong
+    public boolean insertDrugstore(DrugStore drugStore) {
+        assert(drugStore != null);
+        ...
+    }
+    // Right
+    public boolean insertDrugstore(DrugStore drugStore) {
+        assert (drugStore != null) : "drugStore object must never be null";
+        ...
+    }
+```
+
+
+# **11. A Very Brief Example**
 
 ```java
 /***********************************
