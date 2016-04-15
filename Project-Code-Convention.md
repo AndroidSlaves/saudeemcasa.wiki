@@ -296,12 +296,7 @@ All keys must be in the same line of command. The value of a tab must be equival
         double userLatitude = gps.getLatitude();
 
         for(int i = 0; i < list.size(); i++) {
-            float resultsadapter[] = new float[1];
-
-            Location.distanceBetween(Double.parseDouble(list.get(i).getLatitude()),
-                        Double.parseDouble(list.get(i).getLongitude()),
-                        userLatitude, userLongitude, resultsadapter);
-            list.get(i).setDistance(resultsadapter[0]);
+            ...
          }
          sort(list, new DistanceComparator());
          return true;
@@ -315,12 +310,7 @@ All keys must be in the same line of command. The value of a tab must be equival
         double userLatitude = gps.getLatitude();
 
         for ( int i = 0; i < list.size(); i++ ) {
-            float resultsadapter[] = new float[1];
-
-            Location.distanceBetween(Double.parseDouble(list.get(i).getLatitude()),
-                        Double.parseDouble(list.get(i).getLongitude()),
-                        userLatitude, userLongitude, resultsadapter);
-            list.get(i).setDistance(resultsadapter[0]);
+            ...
          }
          sort(list, new DistanceComparator());
          return true;
