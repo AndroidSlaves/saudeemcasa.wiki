@@ -305,7 +305,8 @@ All keys must be in the same line of command. The value of a tab must be equival
     }
 
    // Wrong Way.
-  if ( gps.canGetLocation() == true) {
+if ( gps.canGetLocation() == true) 
+  {
         double userLongitude = gps.getLongitude();
         double userLatitude = gps.getLatitude();
 
@@ -314,9 +315,6 @@ All keys must be in the same line of command. The value of a tab must be equival
          }
          sort(list, new DistanceComparator());
          return true;
-  }
-  else if ( gps.canGetLocation() == false) {
-         return false;
   }
 ```
 
