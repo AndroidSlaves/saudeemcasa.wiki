@@ -451,11 +451,11 @@ When using "Throws" to pass the exception on to the next function in order to tr
 # **10. A Very Brief Example**
 
 ```java
-/*
+/***********************************
  * Class name: ResumedCodeConvention (.java)
  *
  * Purpose: Resume all Code Conventions.
- */
+ ***********************************/
 
 // Package of file.
 package mds.gpp.saudeemcasa.sample;
@@ -476,7 +476,6 @@ import mds.gpp.saudeemcasa.R;
  * Describes something about class.
  */
 public class ResumedCodeConvention {
-    // ### First, the attributes of class. ###    
     
     // Hello! This is a single line comment!
     // Always initialize variables, lowerCammelCase, and pay attention on blank spaces.
@@ -485,14 +484,9 @@ public class ResumedCodeConvention {
     // This is an global variable. Name like this -> VARIABLE_NAME.
     public static final int MAX_VALUE = 10;
 
-
-    // ### Constructor of class. ###
     public ResumedCodeConvention() {
         ...
     }
-
-    
-    // ### Methods of class. ###
     
     /*
      * Methods must be named in lowerCammelCase,
