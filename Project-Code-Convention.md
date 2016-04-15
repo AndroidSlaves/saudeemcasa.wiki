@@ -18,7 +18,8 @@
     * [7.5. Annotations](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#75-annotations)
 8. [Test](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#8-test)
 9. [Exceptions](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#9-exceptions)
-10. [A Very Brief Example](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#10-a-very-brief-example)
+10. [Asserts]()
+11. [A Very Brief Example]()
 
 # **1. Naming Files**
 
@@ -133,8 +134,12 @@ Example:
 public void onStatusChanged(String provider, int status, Bundle extras) {
     ...
 }
-```
 
+```
+  Error messages must start with upper case and finish with finish dot. follow the pattern:
+```java
+msgNeutralBuilder.setTitle("Falha na Conexão").setMessage("Não foi possível baixar os dados do servidor.");        
+```
 # **4. Attributes/Variables**
 
 The attributes must follow this formatting standard:
