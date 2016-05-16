@@ -207,7 +207,8 @@ Example of Class comment:
      * @param drugstoreId
      *           int value that represents the stablishment unique identification number.
      *
-     * @return response from http connection. (String)
+     * @return 
+     *           response from http connection. (String)
      *
      * @throws ConnectionErrorException
      *           Means that there were a problem getting the ratting from the server. 
