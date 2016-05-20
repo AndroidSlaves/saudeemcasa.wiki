@@ -200,28 +200,37 @@ Example of Class comment:
    /**
      * Save or update rate from user on server database.
      *
-     * @param rate
+     * @param RATE
      *           float value received from user input.
-     * @param androidId
-     *           string value that represents the unique android identification number.
-     * @param drugstoreId
-     *           int value that represents the stablishment unique identification number.
+     * @param ANDROID_ID
+     *           string value that represents the unique android id.
+     * @param HOSPITAL_ID
+     *           int value that represents the stablishment unique id.
      *
-     * @return 
-     *           response from http connection. (String)
+     * @return response from http connection.
      *
      * @throws ConnectionErrorException
-     *           Means that there were a problem getting the ratting from the server. 
      */
-    public String updateRate(int rate,String androidId,String drugstoreId ) throws 
-                         ConnectionErrorException {
+    public String updateRate(final int RATE, String ANDROID_ID, String HOSPITAL_ID)
+            throws ConnectionErrorException {
+        assert (RATE >= 0) : "minimum rate value interval.";
+        assert (RATE <= 5) : "maximum rate value interval.";
+        assert (ANDROID_ID != null) : "Null androidId treatment.";
+        assert (ANDROID_ID.length() > 2) : "Minor character androidId treatment.";
+        assert (HOSPITAL_ID != null) : "Nothing stored on hospitalId.";
+        assert (HOSPITAL_ID.length() >= 1) : "Verify hospitalId minor character.";
+
+        // Define ip address string.
         HttpConnection connection = new HttpConnection();
-        String response = null;
+        final String SERVER_IP_ADDRESS = "http://159.203.95.153:3000/rate/gid/";
+        final String IP_ADDRESS_WITH_ANDROID_ID = SERVER_IP_ADDRESS + HOSPITAL_ID + "/aid/"
+                + ANDROID_ID;
+        final String IP_ADDRESS_WITH_RATING = IP_ADDRESS_WITH_ANDROID_ID + "/rating/" + RATE;
 
-        response = connection.newRequest("http://159.203.95.153:3000"+"/"+"rate"+"/"+
-                          "gid"+"/"+ drugstoreId+"/"+"aid"+"/"+androidId+"/"+"rating"+"/"+rate);
+        // Make request.
+        final String RESPONSE_WITH_RATES = connection.newRequest(IP_ADDRESS_WITH_RATING);
 
-        return response;
+        return RESPONSE_WITH_RATES;
     }
 ```
 
