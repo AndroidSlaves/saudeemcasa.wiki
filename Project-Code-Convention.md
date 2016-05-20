@@ -140,6 +140,15 @@ public void onStatusChanged(String provider, int status, Bundle extras) {
 ```java
 msgNeutralBuilder.setTitle("Falha na Conexão").setMessage("Não foi possível baixar os dados do servidor.");        
 ```
+
+Also parameters that are not modified during execution of method should be constant and defined "final" following the rules for constant declaration: NAME_NAME
+
+Exemple:
+```java
+    public String updateRate(final int RATE, String ANDROID_ID, String HOSPITAL_ID){
+        ...
+}
+```
 # **4. Attributes/Variables**
 
 The attributes must follow this formatting standard:
@@ -150,6 +159,7 @@ The attributes must follow this formatting standard:
 * They can't have special characters.
 * For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
 * Global variables should not be used, but if it must then it shall follow the java pattern: NAME_NAME
+* Contantes should also follow the pattern: NAME_NAME
 
 Example of variables:
 ```java
@@ -271,7 +281,7 @@ When `if` / `else` statement have no action, leave a commentary like this.
 Example 1:
 ```java
 if(DrugStoreDao.instance != null) {
-    /* !Nothing To Do. */
+    /*Nothing To Do.*/
 } else {
     DrugStoreDao.instance = new DrugStoreDao( context );
 }
@@ -282,7 +292,7 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
                         hospitalController.getAllHospitals().size()>0) {
     toListScreen();
 } else {
-    /* ! Nothing To Do. */
+    /*Nothing To Do.*/
 }
 ```
 
