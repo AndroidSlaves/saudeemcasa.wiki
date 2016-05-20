@@ -217,9 +217,11 @@ Example of Class comment:
      * @param HOSPITAL_ID
      *           int value that represents the stablishment unique id.
      *
-     * @return response from http connection.
+     * @return 
+     *           response from http connection.
      *
      * @throws ConnectionErrorException
+     *           there maybe a problem connecting to server.
      */
     public String updateRate(final int RATE, String ANDROID_ID, String HOSPITAL_ID)
             throws ConnectionErrorException {
